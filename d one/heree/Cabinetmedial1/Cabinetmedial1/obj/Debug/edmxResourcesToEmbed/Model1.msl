@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="cabinetModelStoreContainer" CdmEntityContainer="cabinetEntities">
+    <EntitySetMapping Name="Analyse">
+      <EntityTypeMapping TypeName="cabinetModel.Analyse">
+        <MappingFragment StoreEntitySet="Analyse">
+          <ScalarProperty Name="IdAna" ColumnName="IdAna" />
+          <ScalarProperty Name="DateAn" ColumnName="DateAn" />
+          <ScalarProperty Name="DateRetour" ColumnName="DateRetour" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Medecin">
+      <EntityTypeMapping TypeName="cabinetModel.Medecin">
+        <MappingFragment StoreEntitySet="Medecin">
+          <ScalarProperty Name="NumeroM" ColumnName="NumeroM" />
+          <ScalarProperty Name="nomM" ColumnName="nomM" />
+          <ScalarProperty Name="prenomM" ColumnName="prenomM" />
+          <ScalarProperty Name="passs" ColumnName="passs" />
+          <ScalarProperty Name="tel" ColumnName="tel" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Medicament">
+      <EntityTypeMapping TypeName="cabinetModel.Medicament">
+        <MappingFragment StoreEntitySet="Medicament">
+          <ScalarProperty Name="Idmed" ColumnName="Idmed" />
+          <ScalarProperty Name="NomMedi" ColumnName="NomMedi" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Ordonnance">
+      <EntityTypeMapping TypeName="cabinetModel.Ordonnance">
+        <MappingFragment StoreEntitySet="Ordonnance">
+          <ScalarProperty Name="IdOrd" ColumnName="IdOrd" />
+          <ScalarProperty Name="Dateord" ColumnName="Dateord" />
+          <ScalarProperty Name="Idmed" ColumnName="Idmed" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Pat">
+      <EntityTypeMapping TypeName="cabinetModel.Pat">
+        <MappingFragment StoreEntitySet="Pat">
+          <ScalarProperty Name="idT" ColumnName="idT" />
+          <ScalarProperty Name="NomPat" ColumnName="NomPat" />
+          <ScalarProperty Name="PrenomPat" ColumnName="PrenomPat" />
+          <ScalarProperty Name="Sexe" ColumnName="Sexe" />
+          <ScalarProperty Name="DateNais" ColumnName="DateNais" />
+          <ScalarProperty Name="ville" ColumnName="ville" />
+          <ScalarProperty Name="tel" ColumnName="tel" />
+          <ScalarProperty Name="StuaTionFami" ColumnName="StuaTionFami" />
+          <ScalarProperty Name="GroupeSanguin" ColumnName="GroupeSanguin" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Patient">
+      <EntityTypeMapping TypeName="cabinetModel.Patient">
+        <MappingFragment StoreEntitySet="Patient">
+          <ScalarProperty Name="idPat" ColumnName="idPat" />
+          <ScalarProperty Name="NomPat" ColumnName="NomPat" />
+          <ScalarProperty Name="PrenomPat" ColumnName="PrenomPat" />
+          <ScalarProperty Name="Sexe" ColumnName="Sexe" />
+          <ScalarProperty Name="DateNais" ColumnName="DateNais" />
+          <ScalarProperty Name="ville" ColumnName="ville" />
+          <ScalarProperty Name="tel" ColumnName="tel" />
+          <ScalarProperty Name="StuaTionFami" ColumnName="StuaTionFami" />
+          <ScalarProperty Name="GroupeSanguin" ColumnName="GroupeSanguin" />
+          <ScalarProperty Name="PrixAPayer" ColumnName="PrixAPayer" />
+          <ScalarProperty Name="IdOrd" ColumnName="IdOrd" />
+          <ScalarProperty Name="IdAna" ColumnName="IdAna" />
+          <ScalarProperty Name="IdRdv" ColumnName="IdRdv" />
+          <ScalarProperty Name="NumeroM" ColumnName="NumeroM" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="RendezVous">
+      <EntityTypeMapping TypeName="cabinetModel.RendezVous">
+        <MappingFragment StoreEntitySet="RendezVous">
+          <ScalarProperty Name="IdRdv" ColumnName="IdRdv" />
+          <ScalarProperty Name="Daterdv" ColumnName="Daterdv" />
+          <ScalarProperty Name="numeroS" ColumnName="numeroS" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Secretaire">
+      <EntityTypeMapping TypeName="cabinetModel.Secretaire">
+        <MappingFragment StoreEntitySet="Secretaire">
+          <ScalarProperty Name="NumeroS" ColumnName="NumeroS" />
+          <ScalarProperty Name="nomS" ColumnName="nomS" />
+          <ScalarProperty Name="prenomS" ColumnName="prenomS" />
+          <ScalarProperty Name="passs" ColumnName="passs" />
+          <ScalarProperty Name="tel" ColumnName="tel" />
+          <ScalarProperty Name="DateDebut" ColumnName="DateDebut" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

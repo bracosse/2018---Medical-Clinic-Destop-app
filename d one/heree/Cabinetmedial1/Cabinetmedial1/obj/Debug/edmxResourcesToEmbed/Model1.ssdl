@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="cabinetModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Analyse">
+    <Key>
+      <PropertyRef Name="IdAna" />
+    </Key>
+    <Property Name="IdAna" Type="int" Nullable="false" />
+    <Property Name="DateAn" Type="datetime" />
+    <Property Name="DateRetour" Type="datetime" />
+  </EntityType>
+  <EntityType Name="Medecin">
+    <Key>
+      <PropertyRef Name="NumeroM" />
+    </Key>
+    <Property Name="NumeroM" Type="int" Nullable="false" />
+    <Property Name="nomM" Type="varchar" MaxLength="50" />
+    <Property Name="prenomM" Type="varchar" MaxLength="50" />
+    <Property Name="passs" Type="int" />
+    <Property Name="tel" Type="int" />
+  </EntityType>
+  <EntityType Name="Medicament">
+    <Key>
+      <PropertyRef Name="Idmed" />
+    </Key>
+    <Property Name="Idmed" Type="int" Nullable="false" />
+    <Property Name="NomMedi" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Ordonnance">
+    <Key>
+      <PropertyRef Name="IdOrd" />
+    </Key>
+    <Property Name="IdOrd" Type="int" Nullable="false" />
+    <Property Name="Dateord" Type="datetime" />
+    <Property Name="Idmed" Type="int" />
+  </EntityType>
+  <EntityType Name="Pat">
+    <Key>
+      <PropertyRef Name="idT" />
+    </Key>
+    <Property Name="idT" Type="int" Nullable="false" />
+    <Property Name="NomPat" Type="nvarchar" MaxLength="50" />
+    <Property Name="PrenomPat" Type="nvarchar" MaxLength="50" />
+    <Property Name="Sexe" Type="nvarchar" MaxLength="50" />
+    <Property Name="DateNais" Type="datetime" />
+    <Property Name="ville" Type="nvarchar" MaxLength="50" />
+    <Property Name="tel" Type="nvarchar" MaxLength="50" />
+    <Property Name="StuaTionFami" Type="nvarchar" MaxLength="50" />
+    <Property Name="GroupeSanguin" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="Patient">
+    <Key>
+      <PropertyRef Name="idPat" />
+    </Key>
+    <Property Name="idPat" Type="int" Nullable="false" />
+    <Property Name="NomPat" Type="nvarchar" MaxLength="50" />
+    <Property Name="PrenomPat" Type="nvarchar" MaxLength="50" />
+    <Property Name="Sexe" Type="nvarchar" MaxLength="50" />
+    <Property Name="DateNais" Type="datetime" />
+    <Property Name="ville" Type="nvarchar" MaxLength="50" />
+    <Property Name="tel" Type="nvarchar" MaxLength="50" />
+    <Property Name="StuaTionFami" Type="nvarchar" MaxLength="50" />
+    <Property Name="GroupeSanguin" Type="nvarchar" MaxLength="50" />
+    <Property Name="PrixAPayer" Type="nvarchar" MaxLength="50" />
+    <Property Name="IdOrd" Type="int" />
+    <Property Name="IdAna" Type="int" />
+    <Property Name="IdRdv" Type="int" />
+    <Property Name="NumeroM" Type="int" />
+  </EntityType>
+  <EntityType Name="RendezVous">
+    <Key>
+      <PropertyRef Name="IdRdv" />
+    </Key>
+    <Property Name="IdRdv" Type="int" Nullable="false" />
+    <Property Name="Daterdv" Type="datetime" />
+    <Property Name="numeroS" Type="int" />
+  </EntityType>
+  <EntityType Name="Secretaire">
+    <Key>
+      <PropertyRef Name="NumeroS" />
+    </Key>
+    <Property Name="NumeroS" Type="int" Nullable="false" />
+    <Property Name="nomS" Type="varchar" MaxLength="50" />
+    <Property Name="prenomS" Type="varchar" MaxLength="50" />
+    <Property Name="passs" Type="int" />
+    <Property Name="tel" Type="int" />
+    <Property Name="DateDebut" Type="datetime" />
+  </EntityType>
+  <Association Name="FK__Ordonnanc__Idmed__1A14E395">
+    <End Role="Medicament" Type="Self.Medicament" Multiplicity="0..1" />
+    <End Role="Ordonnance" Type="Self.Ordonnance" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Medicament">
+        <PropertyRef Name="Idmed" />
+      </Principal>
+      <Dependent Role="Ordonnance">
+        <PropertyRef Name="Idmed" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Patient__IdAna__239E4DCF">
+    <End Role="Analyse" Type="Self.Analyse" Multiplicity="0..1" />
+    <End Role="Patient" Type="Self.Patient" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Analyse">
+        <PropertyRef Name="IdAna" />
+      </Principal>
+      <Dependent Role="Patient">
+        <PropertyRef Name="IdAna" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Patient__IdOrd__22AA2996">
+    <End Role="Ordonnance" Type="Self.Ordonnance" Multiplicity="0..1" />
+    <End Role="Patient" Type="Self.Patient" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Ordonnance">
+        <PropertyRef Name="IdOrd" />
+      </Principal>
+      <Dependent Role="Patient">
+        <PropertyRef Name="IdOrd" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Patient__IdRdv__24927208">
+    <End Role="RendezVous" Type="Self.RendezVous" Multiplicity="0..1" />
+    <End Role="Patient" Type="Self.Patient" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="RendezVous">
+        <PropertyRef Name="IdRdv" />
+      </Principal>
+      <Dependent Role="Patient">
+        <PropertyRef Name="IdRdv" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Patient__NumeroM__25869641">
+    <End Role="Medecin" Type="Self.Medecin" Multiplicity="0..1" />
+    <End Role="Patient" Type="Self.Patient" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Medecin">
+        <PropertyRef Name="NumeroM" />
+      </Principal>
+      <Dependent Role="Patient">
+        <PropertyRef Name="NumeroM" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__RendezVou__numer__08EA5793">
+    <End Role="Secretaire" Type="Self.Secretaire" Multiplicity="0..1" />
+    <End Role="RendezVous" Type="Self.RendezVous" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Secretaire">
+        <PropertyRef Name="NumeroS" />
+      </Principal>
+      <Dependent Role="RendezVous">
+        <PropertyRef Name="numeroS" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="cabinetModelStoreContainer">
+    <EntitySet Name="Analyse" EntityType="Self.Analyse" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Medecin" EntityType="Self.Medecin" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Medicament" EntityType="Self.Medicament" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Ordonnance" EntityType="Self.Ordonnance" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Pat" EntityType="Self.Pat" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Patient" EntityType="Self.Patient" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="RendezVous" EntityType="Self.RendezVous" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Secretaire" EntityType="Self.Secretaire" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK__Ordonnanc__Idmed__1A14E395" Association="Self.FK__Ordonnanc__Idmed__1A14E395">
+      <End Role="Medicament" EntitySet="Medicament" />
+      <End Role="Ordonnance" EntitySet="Ordonnance" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Patient__IdAna__239E4DCF" Association="Self.FK__Patient__IdAna__239E4DCF">
+      <End Role="Analyse" EntitySet="Analyse" />
+      <End Role="Patient" EntitySet="Patient" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Patient__IdOrd__22AA2996" Association="Self.FK__Patient__IdOrd__22AA2996">
+      <End Role="Ordonnance" EntitySet="Ordonnance" />
+      <End Role="Patient" EntitySet="Patient" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Patient__IdRdv__24927208" Association="Self.FK__Patient__IdRdv__24927208">
+      <End Role="RendezVous" EntitySet="RendezVous" />
+      <End Role="Patient" EntitySet="Patient" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Patient__NumeroM__25869641" Association="Self.FK__Patient__NumeroM__25869641">
+      <End Role="Medecin" EntitySet="Medecin" />
+      <End Role="Patient" EntitySet="Patient" />
+    </AssociationSet>
+    <AssociationSet Name="FK__RendezVou__numer__08EA5793" Association="Self.FK__RendezVou__numer__08EA5793">
+      <End Role="Secretaire" EntitySet="Secretaire" />
+      <End Role="RendezVous" EntitySet="RendezVous" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|c:\\users\\habbo\\onedrive\\bureau\\soutn\\d one\\heree\\cabinetmedial1\\cabinetmedial1\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|solutionrelative:cabinetmedial1\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|c:\\users\\habbo\\onedrive\\bureau\\soutn\\d one\\heree\\cabinetmedial1\\cabinetmedial1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|solutionrelative:cabinetmedial1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|c:\\users\\habbo\\onedrive\\bureau\\soutn\\d one\\heree\\cabinetmedial1\\cabinetmedial1\\accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|solutionrelative:cabinetmedial1\\accueil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\cabinetmedial1\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|solutionrelative:cabinetmedial1\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\cabinetmedial1\\conexion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|solutionrelative:cabinetmedial1\\conexion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\cabinetmedial1\\conexion.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{7C475663-D924-4D89-ABB6-DC0074E73D73}|Cabinetmedial1\\Cabinetmedial1.csproj|solutionrelative:cabinetmedial1\\conexion.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Accueil.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Accueil.cs",
+              "RelativeDocumentMoniker": "Cabinetmedial1\\Accueil.cs",
+              "ToolTip": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Accueil.cs [Design]",
+              "RelativeToolTip": "Cabinetmedial1\\Accueil.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:59:12.21Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Program.cs",
+              "RelativeDocumentMoniker": "Cabinetmedial1\\Program.cs",
+              "ToolTip": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Program.cs",
+              "RelativeToolTip": "Cabinetmedial1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:59:03.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Conexion.cs",
+              "RelativeDocumentMoniker": "Cabinetmedial1\\Conexion.cs",
+              "ToolTip": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Conexion.cs",
+              "RelativeToolTip": "Cabinetmedial1\\Conexion.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:51:25.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Conexion.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Conexion.cs",
+              "RelativeDocumentMoniker": "Cabinetmedial1\\Conexion.cs",
+              "ToolTip": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Conexion.cs [Design]*",
+              "RelativeToolTip": "Cabinetmedial1\\Conexion.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:51:22.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Conexion.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Conexion.Designer.cs",
+              "RelativeDocumentMoniker": "Cabinetmedial1\\Conexion.Designer.cs",
+              "ToolTip": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Conexion.Designer.cs*",
+              "RelativeToolTip": "Cabinetmedial1\\Conexion.Designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T16:51:08.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Conexion.resx",
+              "DocumentMoniker": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Conexion.resx",
+              "RelativeDocumentMoniker": "Cabinetmedial1\\Conexion.resx",
+              "ToolTip": "C:\\Users\\habbo\\OneDrive\\Bureau\\soutn\\d one\\heree\\Cabinetmedial1\\Cabinetmedial1\\Conexion.resx*",
+              "RelativeToolTip": "Cabinetmedial1\\Conexion.resx*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-19T16:51:08.8Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

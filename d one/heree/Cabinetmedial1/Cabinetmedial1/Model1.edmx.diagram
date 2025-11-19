@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ae2c26db44d2472db0e16adf055e859a" Name="Diagram1">
+        <EntityTypeShape EntityType="cabinetModel.Analyse" Width="1.5" PointX="7.375" PointY="0.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="cabinetModel.Medecin" Width="1.5" PointX="1.75" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="cabinetModel.Medicament" Width="1.5" PointX="0.5" PointY="0.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="cabinetModel.Ordonnance" Width="1.5" PointX="3" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="cabinetModel.Pat" Width="1.5" PointX="8.5" PointY="2.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="cabinetModel.Patient" Width="1.5" PointX="5.25" PointY="0.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="cabinetModel.RendezVous" Width="1.5" PointX="4.75" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="cabinetModel.Secretaire" Width="1.5" PointX="0.5" PointY="5.375" IsExpanded="true" />
+        <AssociationConnector Association="cabinetModel.FK__Patient__IdAna__239E4DCF" ManuallyRouted="false" />
+        <AssociationConnector Association="cabinetModel.FK__Patient__NumeroM__25869641" ManuallyRouted="false" />
+        <AssociationConnector Association="cabinetModel.FK__Ordonnanc__Idmed__1A14E395" ManuallyRouted="false" />
+        <AssociationConnector Association="cabinetModel.FK__Patient__IdOrd__22AA2996" ManuallyRouted="false" />
+        <AssociationConnector Association="cabinetModel.FK__Patient__IdRdv__24927208" ManuallyRouted="false" />
+        <AssociationConnector Association="cabinetModel.FK__RendezVou__numer__08EA5793" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
